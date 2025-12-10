@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrera en Inteligencia Artificial y Programación</title>
+  <meta name="description" content="Conoce la carrera de Inteligencia Artificial: beneficios, características, bondades y su relación con Programación.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f1a; --card:#121829; --text:#e7eefc; --muted:#a9b6d9;
+      --primary:#4f7cff; --primary-700:#3a5ed6; --accent:#10b981; --warning:#f59e0b;
+      --border:#1f2842;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+    a{color:var(--primary);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{
+      position:sticky;top:0;background:rgba(11,15,26,.85);backdrop-filter:saturate(140%) blur(8px);
+      border-bottom:1px solid var(--border);z-index:50
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .brand .logo{
+      width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));
+      display:grid;place-items:center;color:#fff;font-size:18px
+    }
+    .nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    .nav a{color:var(--text);opacity:.9}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--border)}
+    .btn-primary{background:var(--primary);color:#fff;border-color:transparent}
+    .btn-outline{color:var(--text)}
+    .hero{
+      padding:70px 0;background:
+        radial-gradient(800px 300px at 15% 0%, rgba(79,124,255,.25), transparent 60%),
+        radial-gradient(800px 300px at 85% 0%, rgba(16,185,129,.18), transparent 60%);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:600;letter-spacing:.04em}
+    h1{font-size:42px;line-height:1.1;margin:10px 0 14px}
+    .lead{color:var(--muted);font-size:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .kpi{display:flex;align-items:center;gap:14px;padding:12px;border-radius:12px;background:rgba(79,124,255,.08);border:1px dashed var(--border)}
+    .tag{font-size:13px;color:var(--muted);border:1px solid var(--border);padding:6px 10px;border-radius:999px;display:inline-block}
+    section{padding:60px 0}
+    h2{font-size:28px;margin:0 0 16px}
+    h3{font-size:20px;margin:16px 0 10px}
+    ul{margin:0;padding-left:18px}
+    li{margin:8px 0}
+    .highlight{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25);border-radius:12px;padding:14px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted)}
+    .pill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{background:rgba(31,40,66,.6);border:1px solid var(--border);color:var(--muted);padding:8px 12px;border-radius:999px;font-size:13px}
+    .timeline{border-left:2px solid var(--border);padding-left:16px}
+    .timeline-item{margin:12px 0}
+    .testimonial{display:flex;gap:14px;align-items:flex-start}
+    .avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent))}
+    @media (max-width:900px){.hero-grid,.grid-3,.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <span>Inteligencia Artificial</span>
+      </div>
+      <ul>
+        <li><a href="#ia">IA</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#caracteristicas">Características</a></li>
+        <li><a href="#bondades">Bondades</a></li>
+        <li><a href="#programacion">Programación</a></li>
+        <li><a href="#plan">Plan de estudios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a class="btn btn-outline" href="#inscripciones">Inscripciones</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Forma el futuro con IA</div>
+        <h1>Carrera en Inteligencia Artificial con base sólida en Programación</h1>
+        <p class="lead">Domina modelos, datos y software para crear soluciones que impacten salud, energía, finanzas y educación. Aprende desde lo esencial hasta la vanguardia, con proyectos reales y mentoría experta.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#inscripciones">Postúlate hoy</a>
+          <a class="btn btn-outline" href="#plan">Ver plan</a>
+        </div>
+        <div class="grid" style="margin-top:18px">
+          <div class="kpi"><strong>Tasa de empleabilidad alta:</strong> perfiles de IA y programación lideran la demanda laboral.</div>
+          <div class="kpi"><strong>Aprendizaje práctico:</strong> portafolio con 6+ proyectos aplicados a la industria.</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Habilidades clave</h3>
+        <div class="pill-list">
+          <span class="pill">Python</span><span class="pill">Aprendizaje automático</span><span class="pill">Deep Learning</span><span class="pill">MLOps</span><span class="pill">NLP</span><span class="pill">Visión computacional</span><span class="pill">Data Engineering</span><span class="pill">Ética de IA</span>
+        </div>
+        <div style="height:16px"></div>
+        <h3>Resultados</h3>
+        <ul>
+          <li><strong>Empleabilidad:</strong> preparado para roles como ML Engineer, Data Scientist y AI Product Developer.</li>
+          <li><strong>Certificaciones:</strong> guía para certificaciones reconocidas en la industria.</li>
+          <li><strong>Portafolio:</strong> repositorios y demos listos para entrevistas.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ia">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>¿Qué es la Inteligencia Artificial?</h2>
+        <p>La IA es el conjunto de técnicas que permiten a las máquinas aprender, percibir, razonar y tomar decisiones con datos. Integra estadística, programación y ciencia de datos para construir sistemas que se adaptan y mejoran continuamente.</p>
+        <div class="highlight">
+          <strong>Aplicaciones:</strong> diagnóstico médico asistido, recomendadores, asistentes inteligentes, detección de fraude, mantenimiento predictivo y más.
+        </div>
+      </div>
+      <div class="card">
+        <h2>La base: Programación</h2>
+        <p>La carrera se sustenta en programación moderna: escribir código limpio, versionar, probar y desplegar. Sin una base sólida en software, los modelos no escalan ni llegan a producción.</p>
+        <ul>
+          <li><strong>Lenguajes clave:</strong> Python, SQL, y nociones de JavaScript para visualización.</li>
+          <li><strong>Buenas prácticas:</strong> pruebas, CI/CD, contenedores y documentación.</li>
+          <li><strong>Arquitectura:</strong> APIs, microservicios y pipelines de datos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <div class="container">
+      <h2>Beneficios de estudiar IA</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Crecimiento profesional</h3>
+          <ul>
+            <li><strong>Demanda:</strong> oportunidades en múltiples industrias.</li>
+            <li><strong>Salario competitivo:</strong> perfiles técnicos con alta valoración.</li>
+            <li><strong>Proyección global:</strong> trabajo remoto y multinacional.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Impacto transversal</h3>
+          <ul>
+            <li><strong>Salud:</strong> apoyo a decisiones clínicas.</li>
+            <li><strong>Educación:</strong> personalización del aprendizaje.</li>
+            <li><strong>Energía:</strong> eficiencia y sostenibilidad.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Aprendizaje continuo</h3>
+          <ul>
+            <li><strong>Vanguardia:</strong> acceso a tecnologías emergentes.</li>
+            <li><strong>Comunidad:</strong> colaboración con equipos multidisciplinares.</li>
+            <li><strong>Portafolio:</strong> proyectos demostrables para entrevistas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="caracteristicas">
+    <div class="container grid grid-3">
+      <div class="card">
+        <h2>Características de la carrera</h2>
+        <ul>
+          <li><strong>Currículo modular:</strong> de fundamentos a especializaciones.</li>
+          <li><strong>Proyectos reales:</strong> datos abiertos y casos de industria.</li>
+          <li><strong>Mentoría:</strong> acompañamiento técnico y de carrera.</li>
+          <li><strong>Evaluación:</strong> basada en retos y entregables.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Metodología</h2>
+        <ul>
+          <li><strong>Aprender haciendo:</strong> sprints y demos.</li>
+          <li><strong>Repositorio:</strong> Git y control de versiones.</li>
+          <li><strong>MLOps:</strong> del notebook al despliegue.</li>
+          <li><strong>Ética:</strong> privacidad, sesgos y transparencia.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Recursos</h2>
+        <ul>
+          <li><strong>Laboratorios:</strong> entornos de cómputo y datasets.</li>
+          <li><strong>Stack:</strong> PyTorch/TensorFlow, scikit-learn, FastAPI.</li>
+          <li><strong>Herramientas:</strong> Docker, CI/CD, monitoreo de modelos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="bondades">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>Bondades y valor social</h2>
+        <p>La IA bien diseñada amplifica capacidades humanas y mejora servicios esenciales. Su bondad está en resolver problemas reales con responsabilidad, inclusión y transparencia.</p>
+        <ul>
+          <li><strong>Accesibilidad:</strong> asistentes que facilitan el uso de tecnología.</li>
+          <li><strong>Seguridad:</strong> detección temprana de riesgos.</li>
+          <li><strong>Sostenibilidad:</strong> optimización de recursos y reducción de huella.</li>
+          <li><strong>Equidad:</strong> análisis para políticas públicas y servicios focalizados.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ética y regulación</h2>
+        <p>Formamos criterios para diseñar IA confiable, explicable y alineada con marcos regulatorios. La responsabilidad es parte del currículo, no un anexo.</p>
+        <ul>
+          <li><strong>Gobernanza de datos:</strong> calidad, privacidad y seguridad.</li>
+          <li><strong>Mitigación de sesgos:</strong> evaluación y mejora continua.</li>
+          <li><strong>Transparencia:</strong> trazabilidad y explicabilidad.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="programacion">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>Lo referente a la carrera de Programación</h2>
+        <p>Programación es el cimiento. Aprenderás a construir sistemas robustos que integren modelos de IA, gestionen datos y escalen a producción.</p>
+        <ul>
+          <li><strong>Paradigmas:</strong> estructurado, orientado a objetos y funcional.</li>
+          <li><strong>Calidad de código:</strong> patrones, pruebas y revisiones.</li>
+          <li><strong>DevOps:</strong> automatización, despliegue y observabilidad.</li>
+          <li><strong>Seguridad:</strong> prácticas seguras y cumplimiento.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Roles profesionales</h2>
+        <ul>
+          <li><strong>Desarrollador backend:</strong> APIs y servicios para modelos.</li>
+          <li><strong>Ingeniero de datos:</strong> ingesta, transformación y calidad.</li>
+          <li><strong>Ingeniero de ML:</strong> entrenamiento, evaluación y MLOps.</li>
+          <li><strong>Científico de datos:</strong> análisis, modelado y storytelling.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="container card">
+      <h2>Plan de estudios sugerido</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Fundamentos</h3>
+          <div class="pill-list">
+            <span class="pill">Programación en Python</span><span class="pill">Álgebra y probabilidad</span><span class="pill">SQL</span><span class="pill">Git</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <h3>Modelado</h3>
+          <div class="pill-list">
+            <span class="pill">Aprendizaje supervisado</span><span class="pill">No supervisado</span><span class="pill">Evaluación y métricas</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <h3>Especializaciones</h3>
+          <div class="pill-list">
+            <span class="pill">Visión computacional</span><span class="pill">NLP</span><span class="pill">Series de tiempo</span><span class="pill">Recomendadores</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <h3>Producción</h3>
+          <div class="pill-list">
+            <span class="pill">MLOps</span><span class="pill">APIs</span><span class="pill">Docker</span><span class="pill">CI/CD</span><span class="pill">Monitoreo</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <h3>Ética y impacto</h3>
+          <div class="pill-list">
+            <span class="pill">Privacidad</span><span class="pill">Sesgos</span><span class="pill">Explicabilidad</span>
+          </div>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-primary" href="#inscripciones">Solicitar información</a>
+        <a class="btn btn-outline" href="#contacto">Agendar charla</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonios">
+    <div class="container">
+      <h2>Testimonios</h2>
+      <div class="grid grid-2">
+        <div class="card testimonial">
+          <div class="avatar"></div>
+          <div>
+            <strong>Lucía — ML Engineer</strong>
+            <p>“El enfoque en MLOps y proyectos reales me permitió conseguir mi primer rol en menos de seis meses.”</p>
+          </div>
+        </div>
+        <div class="card testimonial">
+          <div class="avatar"></div>
+          <div>
+            <strong>Carlos — Data Scientist</strong>
+            <p>“La base en programación marca la diferencia: los modelos que construimos sí llegan a producción.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscripciones">
+    <div class="container card">
+      <h2>Inscripciones abiertas</h2>
+      <p>Completa el formulario y recibe el plan detallado, requisitos y fechas.</p>
+      <form class="grid grid-2" onsubmit="handleSubmit(event)">
+        <div>
+          <label>Nombre</label>
+          <input type="text" name="nombre" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:rgba(18,24,41,.6);color:var(--text)">
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="email" name="email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:rgba(18,24,41,.6);color:var(--text)">
+        </div>
+        <div>
+          <label>Teléfono</label>
+          <input type="tel" name="telefono" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:rgba(18,24,41,.6);color:var(--text)">
+        </div>
+        <div>
+          <label>Interés principal</label>
+          <select name="interes" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:rgba(18,24,41,.6);color:var(--text)">
+            <option>IA aplicada</option>
+            <option>Programación</option>
+            <option>Visión</option>
+            <option>NLP</option>
+            <option>MLOps</option>
+          </select>
+        </div>
+        <div style="grid-column:1/-1">
+          <label>Mensaje</label>
+          <textarea name="mensaje" rows="4" placeholder="Cuéntanos tus objetivos..." style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--border);background:rgba(18,24,41,.6);color:var(--text)"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+      </form>
+      <p id="form-status" class="tag" style="margin-top:12px;display:none"></p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container grid grid-2">
+      <div class="card">
+        <h2>Contacto</h2>
+        <p><strong>Email:</strong> admisiones@tuinstitucion.edu</p>
+        <p><strong>Teléfono:</strong> +52 000 000 0000</p>
+        <p><strong>Dirección:</strong> Pachuquilla, Hgo., México</p>
+        <div class="pill-list">
+          <span class="pill">Horario: L–V 9:00–18:00</span>
+          <span class="pill">Modalidad: presencial / online</span>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Redes</h2>
+        <ul>
+          <li><strong>LinkedIn:</strong> /tuinstitucion</li>
+          <li><strong>Twitter/X:</strong> @tuinstitucion</li>
+          <li><strong>YouTube:</strong> /tuinstitucion</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2025 Tu Institución — Carrera en Inteligencia Artificial y Programación</span>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.style.display = 'inline-block';
+      status.textContent = 'Gracias. Hemos recibido tu solicitud.';
+      // TODO: Conectar a tu backend o servicio (Formspree, Netlify Forms, Google Apps Script, etc.)
+    }
+  </script>
+</body>
+</html>
